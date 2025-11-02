@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="src/output.css" />
+  </head>
+  <body class="bg-gray-700">
+    <!-- Part One Start -->
+    <section
+      id="partOne"
+      class="w-[800px] m-auto mt-20 text-center bg-gray-200 py-30 rounded-3xl"
+    >
+      <h1 class="text-[#473296] text-4xl font-bold capitalize">
+        Number Guessing Game..!
+      </h1>
+      <button
+        id="partOneBtn"
+        type="button"
+        class="py-4 px-10 mt-15 text-teal-100 text-xl font-bold capitalize bg-teal-700 rounded-4xl cursor-pointer"
+      >
+        Start The Game
+      </button>
+    </section>
+    <!-- Part One End -->
+
+    <!-- Part Two Start -->
+    <section
+      id="partTwo"
+      hidden
+      class="w-[800px] m-auto mt-20 text-center bg-gray-200 py-30 rounded-3xl"
+    >
+      <h1 class="text-[#473296] text-4xl font-bold capitalize">Player One</h1>
+      <input
+        type="text"
+        placeholder="Enter Player One Name"
+        class="block m-auto mt-8 outline-0 py-4 px-8 w-[400px] border border-teal-700 rounded-3xl text-lg font-semibold placeholder:text-lg placeholder:font-semibold"
+        id="partTwoInput"
+      />
+      <button
+        id="partTwoBtn"
+        class="py-4 px-10 mt-8 text-teal-100 text-xl font-bold capitalize bg-teal-700 rounded-4xl cursor-pointer"
+      >
+        Play Now
+      </button>
+      <h2
+        id="playerOneNameError"
+        class="py-4 px-10 m-auto mt-8 w-[300px] text-teal-100 text-xl font-bold capitalize bg-red-700 rounded-2xl"
+        hidden
+      >
+        Name Is Missing..!
+      </h2>
+    </section>
+    <!-- Part Two End -->
+
+    <!-- Part Three Start -->
+    <section
+      id="partThree"
+      class="w-[800px] m-auto mt-20 text-center bg-gray-200 py-30 rounded-3xl"
+      hidden
+    >
+      <h1
+        id="partThreeHeading"
+        class="text-[#473296] text-4xl font-bold capitalize"
+      ></h1>
+      <input
+        type="text"
+        placeholder="Guess a number"
+        class="block m-auto mt-8 outline-0 py-4 px-8 w-[400px] border border-teal-700 rounded-3xl text-lg font-semibold placeholder:text-lg placeholder:font-semibold"
+        id="partThreeInput"
+      />
+      <button
+        id="partThreeBtn"
+        class="py-4 px-10 mt-8 text-teal-100 text-xl font-bold capitalize bg-teal-700 rounded-4xl cursor-pointer"
+      >
+        Next
+      </button>
+      <h2
+        id="playerOneNumberError"
+        class="py-4 px-10 m-auto mt-8 w-[300px] text-teal-100 text-xl font-bold capitalize bg-red-700 rounded-2xl"
+        hidden
+      >
+        Number Is Missing..!
+      </h2>
+    </section>
+    <!-- Part Three End -->
+
+    <!-- Part Four Start -->
+    <section
+      id="partFour"
+      class="w-[800px] m-auto mt-20 text-center bg-gray-200 py-30 rounded-3xl"
+      hidden
+    >
+      <h1 class="text-[#473296] text-4xl font-bold capitalize">Player Two</h1>
+      <input
+        type="text"
+        placeholder="Enter Player Two Name"
+        class="block m-auto mt-8 outline-0 py-4 px-8 w-[400px] border border-teal-700 rounded-3xl text-lg font-semibold placeholder:text-lg placeholder:font-semibold"
+        id="partFourInput"
+      />
+      <button
+        id="partFourBtn"
+        class="py-4 px-10 mt-8 text-teal-100 text-xl font-bold capitalize bg-teal-700 rounded-4xl cursor-pointer"
+      >
+        Next
+      </button>
+      <h2
+        id="playerTwoNameError"
+        class="py-4 px-10 m-auto mt-8 w-[300px] text-teal-100 text-xl font-bold capitalize bg-red-700 rounded-2xl"
+        hidden
+      >
+        Name Is Missing..!
+      </h2>
+    </section>
+    <!-- Part Four End -->
+
+    <!-- Part Five Start -->
+    <section
+      id="partFive"
+      class="w-[800px] m-auto mt-20 text-center bg-gray-200 py-30 rounded-3xl"
+      hidden
+    >
+      <h1
+        id="partFiveHeading"
+        class="text-[#473296] text-4xl font-bold capitalize"
+      ></h1>
+      <input
+        type="text"
+        placeholder="Guess a number"
+        class="block m-auto mt-8 outline-0 py-4 px-8 w-[400px] border border-teal-700 rounded-3xl text-lg font-semibold placeholder:text-lg placeholder:font-semibold"
+        id="partFiveInput"
+      />
+      <button
+        id="partFiveBtn"
+        class="py-4 px-10 mt-8 text-teal-100 text-xl font-bold capitalize bg-teal-700 rounded-4xl cursor-pointer"
+      >
+        Game Result..!
+      </button>
+      <h2
+        id="playerTwoNumberError"
+        class="py-4 px-10 m-auto mt-8 w-[300px] text-teal-100 text-xl font-bold capitalize bg-red-700 rounded-2xl"
+        hidden
+      >
+        Number Is Missing..!
+      </h2>
+    </section>
+    <!-- Part Five End -->
+
+    <!-- Part Six Start -->
+    <section
+      id="partSix"
+      class="w-[800px] m-auto mt-20 text-center bg-gray-200 py-30 rounded-3xl"
+      hidden
+    >
+      <h1
+        id="partSixHeading"
+        class="text-[#473296] text-4xl font-bold capitalize"
+      ></h1>
+      <button
+        id="partSixBtn"
+        class="py-4 px-10 mt-8 text-teal-100 text-xl font-bold capitalize bg-teal-700 rounded-4xl cursor-pointer"
+      >
+        Play Again
+      </button>
+    </section>
+    <!-- Part Six End -->
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
